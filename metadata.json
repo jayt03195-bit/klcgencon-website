@@ -1,0 +1,6 @@
+{
+  "name": "KLC GENCON - General Contractor",
+  "description": "A single-page, conversion-optimized website for KLC GENCON general contracting company owned by Kevin Llorente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
