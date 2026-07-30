@@ -13,7 +13,6 @@ export const EstimateFormSection: React.FC<EstimateFormSectionProps> = ({
   preselectedTrade
 }) => {
   const serviceAreaText = formatTextWithPlaceholders(config.serviceArea, config);
-  const displayPhone = config.phone === '[PHONE]' ? '415-786-4297' : config.phone;
   const telLink = cleanPhoneForTelLink(config.phone);
 
   const [formData, setFormData] = useState<EstimateFormData>({
@@ -114,7 +113,7 @@ export const EstimateFormSection: React.FC<EstimateFormSectionProps> = ({
                   <span>Call Direct</span>
                 </a>
                 <a
-                  href="sms:4157864297"
+                  href="sms:"
                   className="flex-1 flex items-center justify-center gap-2 bg-[#1E3E62]/60 hover:bg-[#1E3E62] text-white font-heading font-bold text-sm py-3 px-4 rounded-md transition-colors min-h-[48px]"
                 >
                   <MessageSquare className="w-4 h-4 text-[#F59E0B]" />

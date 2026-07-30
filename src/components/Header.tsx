@@ -100,7 +100,7 @@ export const Header: React.FC<HeaderProps> = ({
                     <span>Call Direct</span>
                   </a>
                   <a
-                    href="sms:4157864297"
+                    href="sms:"
                     className="flex items-center gap-3 px-4 py-3 hover:bg-[#F8FAFC] transition-colors font-body text-sm font-medium text-[#0B192C]"
                   >
                     <MessageSquare className="w-4 h-4 text-[#1E3E62]" />
@@ -204,7 +204,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <span>Call Direct</span>
               </a>
               <a
-                href="sms:4157864297"
+                href="sms:"
                 className="flex items-center justify-center gap-2 bg-[#1E3E62]/60 text-white font-heading font-semibold py-3 rounded-md text-sm min-h-[48px]"
               >
                 <MessageSquare className="w-4 h-4 text-[#F59E0B]" />

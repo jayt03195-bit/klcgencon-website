@@ -25,6 +25,15 @@ export default function App() {
         if (!parsed.serviceArea || parsed.serviceArea === '[SERVICE AREA]') {
           parsed.serviceArea = 'New York';
         }
+        if (parsed.testimonial1Text) {
+          parsed.testimonial1Text = parsed.testimonial1Text.replace(/\[TESTIMONIAL 1\]\s*—?\s*/g, '');
+        }
+        if (parsed.testimonial2Text) {
+          parsed.testimonial2Text = parsed.testimonial2Text.replace(/\[TESTIMONIAL 2\]\s*—?\s*/g, '');
+        }
+        if (parsed.testimonial3Text) {
+          parsed.testimonial3Text = parsed.testimonial3Text.replace(/\[TESTIMONIAL 3\]\s*—?\s*/g, '');
+        }
         return parsed;
       } catch (e) {
         return DEFAULT_PLACEHOLDERS;

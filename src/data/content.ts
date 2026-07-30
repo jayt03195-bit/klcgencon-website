@@ -7,15 +7,15 @@ export const DEFAULT_PLACEHOLDERS: PlaceholderConfig = {
   testimonial1Name: 'Michael R.',
   testimonial1City: 'New York',
   testimonial1Project: 'Kitchen Cabinet & Tile Remodel',
-  testimonial1Text: '[TESTIMONIAL 1] — Kevin replaced our outdated kitchen cabinets and retiled our primary bathroom. He was on site every morning at 7:30 AM, kept the house immaculate, and finished right on budget without any surprise add-ons!',
+  testimonial1Text: 'Kevin replaced our outdated kitchen cabinets and retiled our primary bathroom. He was on site every morning at 7:30 AM, kept the house immaculate, and finished right on budget without any surprise add-ons!',
   testimonial2Name: 'Elena & David M.',
   testimonial2City: 'New York',
   testimonial2Project: 'Custom Deck & Outdoor Fire Pit',
-  testimonial2Text: '[TESTIMONIAL 2] — Finding one contractor who actually does electrical, plumbing, masonry, and finish carpentry to perfection is almost impossible. Kevin built our custom redwood deck and gas fire pit flawlessly.',
+  testimonial2Text: 'Finding one contractor who actually does electrical, plumbing, masonry, and finish carpentry to perfection is almost impossible. Kevin built our custom redwood deck and gas fire pit flawlessly.',
   testimonial3Name: 'Robert K.',
   testimonial3City: 'New York',
   testimonial3Project: 'Complete Interior Upgrade',
-  testimonial3Text: '[TESTIMONIAL 3] — No rotating subcontractor circus. Kevin answered every text within 10 minutes, gave us an honest written estimate, and delivered trade craftsmanship that exceeded our highest expectations.',
+  testimonial3Text: 'No rotating subcontractor circus. Kevin answered every text within 10 minutes, gave us an honest written estimate, and delivered trade craftsmanship that exceeded our highest expectations.',
 };
 
 export const SERVICES_DATA: ServiceCardItem[] = [
@@ -131,7 +131,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
   {
     number: 1,
     title: 'Call or request your estimate',
-    description: 'Reach out directly by calling or texting 415-786-4297 (or [PHONE]) or submitting our quick 4-field online form.',
+    description: 'Reach out directly by calling or texting us or submitting our quick 4-field online form.',
     highlight: 'No call center delays'
   },
   {
@@ -188,6 +188,6 @@ export const FAQ_DATA: FAQItem[] = [
   {
     id: 'faq-7',
     question: 'How do I start my project with KLC GENCON?',
-    answer: 'Starting is fast and simple: call or text 415-786-4297 (or [PHONE]) or fill out our 4-field online form on this page. Kevin will get back to you promptly to schedule your free, no-obligation on-site walkthrough.'
+    answer: 'Starting is fast and simple: call or text us or fill out our 4-field online form on this page. Kevin will get back to you promptly to schedule your free, no-obligation on-site walkthrough.'
   }
 ];

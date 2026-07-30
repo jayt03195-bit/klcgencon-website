@@ -34,7 +34,7 @@ export const MobileCallBar: React.FC<MobileCallBarProps> = ({
 
       {/* Tap to Text */}
       <a
-        href="sms:4157864297"
+        href="sms:"
         className="flex-1 flex items-center justify-center gap-1.5 py-2 text-center border-r border-[#1E3E62]/40 hover:bg-[#1E3E62]/30 transition-colors h-full focus:outline-none"
         aria-label="Text Direct"
       >
